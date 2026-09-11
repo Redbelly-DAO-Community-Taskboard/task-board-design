@@ -1,21 +1,13 @@
-# task-board-design
+# Design deliverables
 
-Design submissions for the Redbelly DAO Community Task Board.
+Public archive index for design tasks on the Redbelly DAO Community Task Board.
 
-**Tasks covered:** 5 (Community Showcase Web Page Redesign), 15 (DAO Website Navigation Overhaul)
+| Task | Repository | Credit |
+| --- | --- | --- |
+| TASK-15 | [Website IA Overhaul](https://github.com/Redbelly-DAO-Community-Taskboard/TASK-15-website-ia-overhaul) | @smartcoded |
+| TASK-17 | [Start Here Onboarding Hub](https://github.com/Redbelly-DAO-Community-Taskboard/TASK-17-start-here-onboarding-hub) | poundeater |
+| TASK-20 | [Where to Buy and Trade RBNT](https://github.com/Redbelly-DAO-Community-Taskboard/TASK-20-where-to-buy-rbnt) | poundeater |
+| TASK-22 | [Meme and Social Asset Pack](https://github.com/Redbelly-DAO-Community-Taskboard/TASK-22-meme-social-asset-pack) | @apicalbmx02 |
 
----
+Each repository includes NOTICE.md with archive and assignment details.
 
-## Submission Requirements
-
-- Figma file published to Figma Community (public link required)
-- All three breakpoints included: desktop (1920px), tablet (768px), mobile (375px)
-- Components properly grouped and labelled for developer handoff
-- Colour styles and typography documented
-- Must strictly match Redbelly's existing visual identity
-
-## Review Criteria
-
-- Brand consistency: indistinguishable from the existing Redbelly website aesthetic
-- Developer-ready: reviewer can export all assets without design clarification questions
-- Responsive: all three breakpoints functional
